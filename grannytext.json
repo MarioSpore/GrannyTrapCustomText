@@ -58,6 +58,13 @@
         {
             "games": ["Cave Story"],
             "response": "Who are you? I've never seen you around here before, child. Oh, oh! That's my doggy! You've returned him to me. That was very nice of you. What??? The red flower? Oh, it's you, Balrog. You look good. How's my stupid daughter been lately? Are you two still trying to do that... Huh... I have no idea what you're talking about, Balrog. A new master... It must be another idiot at it yet again. About my dogs... I have four more still. My little pups... But these legs of mine are so very weak. Sorry for the inconvenience, but would you mind finding the rest of my dogs for me?"
+        },
+
+        {
+            "games": ["eldenring"],
+            "response": "The fallen leaves tell a story. The great Elden Ring was shattered. In our home, across the fog, the Lands Between. Now, Queen Marika the Eternal is nowhere to be found, and in the Night of the Black Knives, Godwyn the Golden was the first to perish. Soon, Marika's offspring, demigods all, claimed the shards of the Elden Ring. The mad taint of their newfound strength triggered the Shattering. A war from which no lord arose. A war leading to abandonment by the Greater Will. Arise now, ye Tarnished. Ye dead, who yet live. The call of long-lost grace speaks to us all."
         }
+
+
     ]
 }
